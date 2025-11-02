@@ -1,0 +1,87 @@
+# Xcode
+#
+# Временные и пользовательские данные IDE
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Проекты и воркспейсы
+*.xcworkspace
+!default.xcworkspace/contents.xcworkspacedata
+
+# Сборочные артефакты
+build/
+DerivedData/
+*.o
+*.LinkFileList
+*.hmap
+
+# Символы и архивы
+*.dSYM.zip
+*.dSYM
+*.ipa
+*.xcarchive
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Firebase / Crashlytics
+GoogleService-Info.plist
+Crashlytics.framework
+Pods/Crashlytics
+Pods/FirebaseAnalytics
+
+# Локальные конфиги, API-ключи
+*.xcconfig
+*.env
+.env*
+config.local.*
+Secrets.plist
+*.key
+*.pem
+*.p12
+
+# Пользовательские файлы и мусор
+*.log
+*.tmp
+*.swp
+*.lock
+*.orig
+*.bak
+*.rej
+Thumbs.db
+
+# Playground’ы
+timeline.xctimeline
+playground.xcworkspace
+
+# SwiftLint / SwiftFormat кэши
+.swiftlint.yml
+.swiftformat
+.swiftlint_cache
+.swiftformat_cache
+
+# Прочее
+.idea/
+.vscode/
+*.mode1v3
+*.pbxuser
+
