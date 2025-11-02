@@ -1,14 +1,17 @@
-//
-//  main.c
-//  printf
-//
-//  Created by KATRIN ▼ on 31.10.25.
-//
-
 #include <stdio.h>
+int main(void)
+{
+    int a=3, b=4;
+    double res = 0.75;
 
-int main(int argc, const char * argv[]) {
-    // insert code here...
-    printf("Hello, World!\n");
-    return 0;
+    printf("||-----|-----|-----|-----||\n");
+    printf("|| act | one | two | res ||\n");
+    printf("||=====+=====+=====+=====||\n");
+    printf("||%5c|%-5d|%-5d|%5.5d||\n", '+', a, b, a+b);
+    printf("||%5c|%5d|%5d|%5.4d||\n", '-', a, b, a-b);
+    printf("||%5c|%5d|%-5d|%5.5d||\n", '*', a, b, a*b);
+    printf("||%-5c|%-5d|%5d|%5.3f||\n", '/', a, b, res);
+    printf("===========================");
+
+    return(0);
 }
